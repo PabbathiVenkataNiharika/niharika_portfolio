@@ -1,42 +1,43 @@
-# 🌐 My Portfolio Website
+# 🌐 Niharika's Portfolio Website
 
-Welcome to my personal portfolio — a showcase of my journey through data, code, and design. This website highlights the projects I’ve worked on, the tools I specialize in, and how to connect with me professionally.
+Welcome to my personal portfolio — a showcase of my journey in software engineering, AI development, and full-stack web technologies. This website highlights my projects, technical skills, certifications, and professional experience.
 
 ---
 
 ## 🚀 Live Demo
 
-🔗 https://vamsi-1charan.github.io/my-portfolio/
+🔗 https://pabbathivenkataniharika.github.io/my_portfolio/
 
 ---
 
 ## 📌 What’s Inside?
 
-- 💼 **Featured Projects** – Real-world work in data science, full-stack development, and automation.
-- 📊 **Dashboards & Data** – Tableau, Power BI, and Python-based visualizations.
-- 🎨 **Designs & UI** – Figma mockups, UI/UX showcases, and web layouts.
-- 📃 **Resume & Contact Info**
+- 💼 **Featured Projects** – Real-world projects in AI, full-stack development, and automation.
+- 🤖 **AI & Software Development** – Applications built using modern technologies and scalable solutions.
+- 🎨 **Responsive UI Designs** – Clean, modern, and user-friendly web interfaces.
+- 📃 **Resume & Contact Information**
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: HTML, CSS, JavaScript
-- **Backend**: Python, Java, Flask
-- **Data Tools**: Pandas, NumPy, Scikit-Learn, SQL
-- **Visualization**: Tableau, Power BI, Matplotlib, Seaborn
+- **Frontend**: HTML, CSS, JavaScript, React
+- **Backend**: Python, Java, Flask, Node.js
+- **Database**: MySQL, SQL
+- **AI & Data Tools**: Pandas, NumPy, Scikit-Learn
+- **Visualization**: Power BI, Tableau, Matplotlib
+- **Tools & Platforms**: Git, GitHub, VS Code, Docker
 - **Design**: Figma, Canva
-- **Hosting**: GitHub Pages
 
 ---
 
 ## 🔗 Connect With Me
 
-- 🌐 Website: https://vamsi-1charan.github.io/my-portfolio/
-- 💼 LinkedIn: https://www.linkedin.com/in/juturu-vamsi-charan-9234b3256/
-- 📧 Email: vamsijvc4@gmail.com
-- 🐙 GitHub: https://github.com/VAMSI-1CHARAN
+- 🌐 Portfolio: https://pabbathivenkataniharika.github.io/my_portfolio/
+- 💼 LinkedIn: https://www.linkedin.com/in/pabbathivenkataniharika/
+- 📧 Email: venkataniharika2003@gmail.com
+- 🐙 GitHub: https://github.com/PabbathiVenkataNiharika
 
 ---
 
-### ⭐ If you like this portfolio, give it a star and connect with me!
+### ⭐ If you like this portfolio, feel free to star the repository and connect with me!
