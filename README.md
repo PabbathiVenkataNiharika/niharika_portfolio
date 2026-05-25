@@ -6,7 +6,7 @@ Welcome to my personal portfolio — a showcase of my journey in software engine
 
 ## 🚀 Live Demo
 
-🔗 https://pabbathivenkataniharika.github.io/my_portfolio/
+🔗 https://pabbathivenkataniharika.github.io/niharika_portfolio/
 
 ---
 
